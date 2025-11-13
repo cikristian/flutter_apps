@@ -1,0 +1,21 @@
+linter:
+  rules:
+    - always_declare_return_types
+    - always_specify_types
+    - prefer_single_quotes
+    - avoid_print
+    - unnecessary_new
+    - prefer_const_constructors
+    - lines_longer_than_80_chars
+    - public_member_api_docs
+    - type_annotate_public_apis
+    - avoid_types_on_closure_parameters
+    - prefer_final_fields
+    - prefer_const_literals_to_create_immutables
+    - unnecessary_this
+    - avoid_annotating_with_dynamic
+    - prefer_is_empty
+    - prefer_contains
+    - prefer_spread_collections
+    - prefer_collection_literals
+    - use_key_in_widget_constructors
